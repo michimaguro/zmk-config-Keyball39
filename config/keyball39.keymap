@@ -60,10 +60,10 @@
         number_layer {
             label = "NUM";
             bindings = <
-&kp EXCL   &kp AT      &kp HASH   &kp DLLR   &kp PRCNT                            &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR   &kp RPAR
-&kp MINUS  &kp TILDE   &kp UNDER  &kp LA(Y)  &trans                               &kp COLON  &kp SQT    &kp UP     &kp LBKT   &kp RBKT
-&kp EQUAL  &trans      &trans     &trans     &trans                               &kp SEMI   &kp LEFT   &kp DOWN   &kp RIGHT  &kp BSLH
-&trans     &trans      &trans     &trans     &trans     &trans     &trans         &trans                                      &trans
+&kp EXCL   &kp AT      &kp HASH    &kp DLLR   &kp PRCNT                            &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR   &kp RPAR
+&kp MINUS  &kp TILDE   &kp UNDER   &kp LA(Y)  &trans                               &kp COLON  &kp SQT    &kp UP     &kp LBKT   &kp RBKT
+&kp EQUAL  &trans      &trans      &trans     &trans                               &kp SEMI   &kp LEFT   &kp DOWN   &kp RIGHT  &kp SLASH
+&trans     &trans      &kp LG(Z)   &trans     &trans     &trans     &trans         &trans                                      &kp BSLH
             >;
         };
 
@@ -105,8 +105,8 @@
             label = "MOUSE";
             bindings = <
 &trans     &trans     &trans     &trans     &trans                               &trans     &trans     &trans     &trans     &trans
-&trans     &trans     &trans     &trans     &trans                               &trans     &trans     &trans     &trans     &mkp LCLK
 &trans     &trans     &trans     &trans     &trans                               &trans     &trans     &trans     &trans     &trans
+&trans     &trans     &trans     &trans     &trans                               &trans     &trans     &trans     &trans     &mkp LCLK
 &trans     &trans     &trans     &trans     &trans     &trans     &trans         &trans                                      &trans
             >;
         };
